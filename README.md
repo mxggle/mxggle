@@ -1,11 +1,7 @@
 # Hi, I'm Harry👋
 
 **Senior Front-end Engineer** · 7+ years · Tokyo 🇯🇵<br>
-Building small, practical products at the intersection of **AI × Language Learning × Developer Tools**.<br>
-
-**What I'm good at** — scaling front-end systems, modernizing legacy platforms, and shipping tools people use daily.<br>
-
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Vue.js](https://img.shields.io/badge/vuejs-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Micro-frontends](https://img.shields.io/badge/Micro--frontends-%231890ff?style=for-the-badge) 
+✨ I love using AI to build tools tailored to my everyday life. Some are inspired by existing products or built on open-source work. Adding my own ideas and sharing what I make brings me a lot of joy.
 
 ## 🔥 Featured Projects
 
@@ -18,8 +14,9 @@ Building small, practical products at the intersection of **AI × Language Learn
 - 🎬 **[Captionary](https://captionary.nihongo.day/)** — Free Chrome extension for learning languages from YouTube, Netflix and Apple TV+: dual subtitles, phrase look-up, a word list, and an AI tutor you choose.
 - 🔍 **[PhraseLens](https://phrase-lens.nihongo.day/)** — Native macOS AI language workspace and in-context translation assistant with Vision OCR, TTS, and multi-model support.
 
-**🛠️ Developer Tools**
+**🛠️ Developer & Productivity Tools**
 
+- 🎙️ **[SayChord](https://github.com/mxggle/SayChord)** — Native macOS voice input with local or cloud speech recognition: press a shortcut, speak, and insert text wherever you're typing.
 - 🎹 **[KeyChord](https://github.com/mxggle/key-chord)** — Native macOS menu-bar app for global hotkey app switching, without Accessibility permissions.
 
 **🎴 Learning materials I built**
@@ -42,14 +39,3 @@ Building small, practical products at the intersection of **AI × Language Learn
 
 <sub>Shipping steadily across TypeScript, Swift, Python and Rust — mostly small products I use every day.</sub>
 
-## 🌍 Languages
-
-| Language | Level |
-|---|---|
-| 🇨🇳 Mandarin | Native |
-| 🇺🇸 English | Professional working proficiency (CEFR B2) |
-| 🇯🇵 Japanese | JLPT N2, pursuing N1 |
-
----
-
-<sub>🎯 Currently: going deeper on applied AI engineering, and building tiny tools that compound over time.</sub>
