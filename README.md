@@ -17,7 +17,7 @@ Building small, practical products at the intersection of **AI × Language Learn
   <br><sub>🇯🇵 日本語の活用形を集中的な反復練習でマスターするトレーナー。</sub>
 - 🎧 **[Shadowing](https://shadowing.nihongo.day/)** — Desktop player for repeat listening and shadowing your own audio: A‑B loops, sentence-by-sentence practice, recording, and transcription. macOS and Windows.
   <br><sub>🇯🇵 手持ちの音声で聞き込みとシャドーイングをするデスクトップアプリ。A‑B リピート、文ごとの練習、録音、文字起こしに対応（macOS・Windows）。</sub>
-- ⚔️ **[kanji-kaisen](https://kanji-kaisen.nihongo.day/learn)** — Gamified kanji learning combining spaced repetition with stroke recognition.
+- ⚔️ **[kanji-kaisen](https://kanji-kaisen.nihongo.day/)** — Gamified kanji learning combining spaced repetition with stroke recognition.
   <br><sub>🇯🇵 間隔反復と筆順認識を組み合わせた、ゲーム感覚の漢字学習アプリ。</sub>
 - 🏠 **[Nichijō](https://nichijo.nihongo.day/)** — What's this called in Japanese? One everyday object or action at a time, with its name and a phrase you can use.
   <br><sub>🇯🇵 「これ、日本語で何ていう？」身近なモノや動作を一つずつ、名前と使える表現で紹介。</sub>
